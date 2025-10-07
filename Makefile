@@ -73,8 +73,8 @@ build-rootfs-%: examiner examinerctl
 		--build-arg GOLANG_VERSION=1.24.4 \
 		--build-arg K0S_VERSION=1.33.2+k0s.0 \
 		--build-arg K0S_KUBECTL_VERSION=1.33.2 \
-		--build-arg K3S_VERSION=1.33.2+k3s1 \
-		--build-arg K3S_KUBECTL_VERSION=1.33.2 \
+		--build-arg K3S_VERSION=1.34.1+k3s1 \
+		--build-arg K3S_KUBECTL_VERSION=1.34.1 \
 		--build-arg K8S_OMNI_VERSION=1.33.2 \
 		--build-arg K8S_OMNI_CNI_PLUGINS_VERSION=1.7.1 \
 		--build-arg K8S_OMNI_CONTAINERD_VERSION=2.1.3 \
